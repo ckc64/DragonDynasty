@@ -22,6 +22,7 @@ dependencies:
   google_fonts: ^6.2.1
   flutter_animate: ^4.5.0
   cached_network_image: ^3.3.1
+  flutter_dotenv: ^5.1.0
 
 dev_dependencies:
   flutter_test:
@@ -40,3 +41,5 @@ flutter:
     - assets/images/dragons/
     - assets/images/backgrounds/
     - assets/images/ui/
+    - assets/images/scenes/
+    - .env

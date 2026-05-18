@@ -1,8 +1,19 @@
 import 'package:flutter/material.dart';
+import 'package:hive/hive.dart';
 
 import '../constants/app_constants.dart';
 
-enum Era { medieval, industrial, modern }
+part 'era.g.dart';
+
+@HiveType(typeId: 3)
+enum Era {
+  @HiveField(0)
+  medieval,
+  @HiveField(1)
+  industrial,
+  @HiveField(2)
+  modern,
+}
 
 extension EraExt on Era {
   String get displayName {

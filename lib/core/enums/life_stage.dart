@@ -1,8 +1,21 @@
 import 'package:flutter/material.dart';
+import 'package:hive/hive.dart';
 
 import '../constants/app_colors.dart';
 
-enum LifeStage { egg, hatchling, adult, ancient }
+part 'life_stage.g.dart';
+
+@HiveType(typeId: 2)
+enum LifeStage {
+  @HiveField(0)
+  egg,
+  @HiveField(1)
+  hatchling,
+  @HiveField(2)
+  adult,
+  @HiveField(3)
+  ancient,
+}
 
 extension LifeStageExt on LifeStage {
   String get displayName {

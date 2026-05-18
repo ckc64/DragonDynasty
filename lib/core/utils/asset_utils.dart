@@ -2,6 +2,7 @@ import '../constants/app_constants.dart';
 import '../enums/dragon_type.dart';
 import '../enums/era.dart';
 import '../enums/life_stage.dart';
+import '../enums/scene_tile.dart';
 
 class AssetUtils {
   AssetUtils._();
@@ -18,6 +19,12 @@ class AssetUtils {
 
   static String getDragonCardPath(DragonType type) =>
       '${AppConstants.uiPath}${type.name}_dragon_card.png';
+
+  static String getFallenDragonPath(DragonType type) =>
+      '${AppConstants.dragonsPath}${type.name}_dragon_fallen.png';
+
+  static String getScenePath(SceneTile scene) =>
+      '${AppConstants.scenesPath}${scene.fileName}.png';
 
   static LifeStage getLifeStageFromAge(int age) {
     if (age <= 0) return LifeStage.egg;

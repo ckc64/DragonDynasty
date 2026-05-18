@@ -1,9 +1,20 @@
 import 'package:flutter/material.dart';
+import 'package:hive/hive.dart';
 
 import '../constants/app_colors.dart';
 import '../constants/app_constants.dart';
 
-enum DragonType { fire, ice, shadow }
+part 'dragon_type.g.dart';
+
+@HiveType(typeId: 1)
+enum DragonType {
+  @HiveField(0)
+  fire,
+  @HiveField(1)
+  ice,
+  @HiveField(2)
+  shadow,
+}
 
 extension DragonTypeExt on DragonType {
   String get displayName {

@@ -4,7 +4,7 @@ class AppConstants {
   // Stats
   static const int maxStat = 100;
   static const int minStat = 0;
-  static const int deathAge = 999;
+  static const int deathAge = 120;
 
   // Age per turn
   static const int minYearsPerTurn = 8;
@@ -13,7 +13,7 @@ class AppConstants {
   // Life stage thresholds
   static const int hatchlingMinAge = 1;
   static const int adultMinAge = 26;
-  static const int ancientMinAge = 201;
+  static const int ancientMinAge = 100;
 
   // Era thresholds
   static const int industrialMinAge = 301;
@@ -48,4 +48,5 @@ class AppConstants {
   static const String dragonsPath = 'assets/images/dragons/';
   static const String backgroundsPath = 'assets/images/backgrounds/';
   static const String uiPath = 'assets/images/ui/';
+  static const String scenesPath = 'assets/images/scenes/';
 }
